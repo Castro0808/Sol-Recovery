@@ -1,0 +1,6 @@
+{
+  "name": "On3r SolRecovery",
+  "description": "Offline-first Solana wallet recovery workbench for BIP39 mnemonic derivation, Phantom and Solflare key export, contract deployment, and Node.js recovery script generation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
